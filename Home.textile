@@ -1,0 +1,2 @@
+Welcome to the BricksVRModding wiki!
+Here you can find different info on documentation concerning BVR modding.
